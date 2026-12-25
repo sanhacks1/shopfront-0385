@@ -1,0 +1,5 @@
+{
+  "name": "shopfront",
+  "version": "1.0.0",
+  "dependencies": {"backoffice": "git+https://github.com/sanhacks1/backoffice-0385.git#main"}
+}
